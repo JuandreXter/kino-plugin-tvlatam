@@ -903,8 +903,17 @@ async function renderLiveScreen({ cat, query, page, device }) {
   }
 
   bodyChildren.push({
+    type: "button",
+    key: "donate_btn",
+    label: "Donar",
+    labelEn: "Donate",
+    variant: "primary",
+    onTap: { ui: [{ toggle: "donate_col", prop: "hidden" }] }
+  });
+  bodyChildren.push({
     type: "col",
     key: "donate_col",
+    hidden: true,
     gap: 8,
     padding: { y: 8 },
     children: [
