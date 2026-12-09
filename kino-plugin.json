@@ -1,0 +1,63 @@
+{
+  "id": "tv-latam-lista",
+  "name": "TV Latam",
+  "creator": "JuandreXter",
+  "version": "0.2.0",
+  "apiVersion": 20,
+  "entry": "plugin.js",
+  "description": "144 canales en vivo de Latinoamérica, España y canales internacionales, agrupados por género. Trae una copia de la lista y puede actualizarla desde una dirección opcional.",
+  "hosts": [],
+  "capabilities": [
+    "home",
+    "resolve",
+    "channels",
+    "screen"
+  ],
+  "screen": {
+    "label": "TV Latam",
+    "labelEn": "TV Latam",
+    "icon": "tv",
+    "menuOpens": "screen",
+    "opensFrom": [
+      "menu",
+      "settings"
+    ],
+    "settingsButton": {
+      "label": "Abrir TV Latam",
+      "labelEn": "Open TV Latam"
+    }
+  },
+  "liveStreamHosts": "any",
+  "settings": [
+    {
+      "key": "lista",
+      "label": "Dirección de la lista M3U (opcional)",
+      "type": "url",
+      "hint": "http://190.108.83.69:8000/playlist.m3u"
+    },
+    {
+      "key": "donate",
+      "type": "section",
+      "label": "Donar",
+      "labelEn": "Donate",
+      "hint": "Elige método de pago",
+      "hintEn": "Choose a payment method"
+    },
+    {
+      "key": "donate_kofi",
+      "type": "link",
+      "label": "Ko-fi",
+      "labelEn": "Ko-fi",
+      "url": "https://ko-fi.com/JuandreXter"
+    },
+    {
+      "key": "donate_mp",
+      "type": "link",
+      "label": "MercadoPago",
+      "labelEn": "MercadoPago",
+      "url": "https://link.mercadopago.com.co/juandrexterplugins"
+    }
+  ],
+  "author": "JuandreXter",
+  "homepage": "https://github.com/JuandreXter/kino-plugin-tvlatam"
+}
