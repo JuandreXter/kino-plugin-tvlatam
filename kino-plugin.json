@@ -59,5 +59,9 @@
     }
   ],
   "author": "JuandreXter",
-  "homepage": "https://github.com/JuandreXter/kino-plugin-tvlatam"
+  "homepage": "https://github.com/JuandreXter/kino-plugin-tvlatam",
+  "signature": {
+    "authorKey": "0036d8031405ef39f52a4c120617f46a8db166fa23867367f7ae68360f7e31cd",
+    "value": "ea44ba579d34f8b621b281085b7fdfa12661ff5be8d8c79417f60b1609d24c845e143262aec769903a4ed801a3266d6e9da3114e0e9c03880d6e745a9593e301"
+  }
 }
