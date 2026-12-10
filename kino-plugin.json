@@ -2,7 +2,7 @@
   "id": "tv-latam-lista",
   "name": "TV Latam",
   "creator": "JuandreXter",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "apiVersion": 20,
   "entry": "plugin.js",
   "description": "144 canales en vivo de Latinoamérica, España y canales internacionales, agrupados por género. Trae una copia de la lista y puede actualizarla desde una dirección opcional.",
@@ -62,6 +62,6 @@
   "homepage": "https://github.com/JuandreXter/kino-plugin-tvlatam",
   "signature": {
     "authorKey": "0036d8031405ef39f52a4c120617f46a8db166fa23867367f7ae68360f7e31cd",
-    "value": "ea44ba579d34f8b621b281085b7fdfa12661ff5be8d8c79417f60b1609d24c845e143262aec769903a4ed801a3266d6e9da3114e0e9c03880d6e745a9593e301"
+    "value": "93e451bd003e91e42fa28221901becf43bd95fd21b816f4188bc9400ece255225a840d1cc59e4703bbc42994be4a28f46fbd96184ff5ed837aba27a9a840bc02"
   }
 }
